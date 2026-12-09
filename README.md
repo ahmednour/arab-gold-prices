@@ -2,9 +2,9 @@
 
 **سعر جرام الذهب الشهري في ثماني دول عربية منذ 1960**
 
-Monthly average price of one gram of gold (24, 22, 21 and 18 karat) in **Saudi Arabia, Egypt, the United Arab Emirates, Kuwait, Qatar, Bahrain, Oman and Jordan**, in each country's own currency, from January 1960 (1966 for the UAE, Qatar and Bahrain) to October 2026.
+Monthly average price of one gram of gold (24, 22, 21 and 18 karat) in **Saudi Arabia, Egypt, the United Arab Emirates, Kuwait, Qatar, Bahrain, Oman and Jordan**, in each country's own currency, from January 1960 (1966 for the UAE, Qatar and Bahrain) to November 2026.
 
-- File: [`arab-gold-prices-monthly.csv`](arab-gold-prices-monthly.csv) (6,190 rows, UTF-8)
+- File: [`arab-gold-prices-monthly.csv`](arab-gold-prices-monthly.csv) (6,197 rows, UTF-8)
 - Page, updates and Arabic documentation: https://www.zahabtoday.com/data
 - Licence: our compilation and the computed prices are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the `usd_rate` column is IMF data and stays under the [IMF terms](https://www.imf.org/en/about/copyright-and-terms) (see below)
 
